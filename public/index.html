@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">Mohamed Tarek Salem | Internal Auditor | GRC & Risk Management Specialist</title>
+<meta name="description" id="pageDesc" content="Mohamed Tarek Salem is an Internal Auditor specializing in Risk Management, GRC, Credit Risk, Internal Controls, Compliance, and Data Analytics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="navbar">
+    <div class="navlogo">Mohamed Tarek Salem</div>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a><a href="#dashboards">Dashboards</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <button class="btn btn-ghost btn-sm" id="navAdminBtn">Admin</button>
+      <button class="burger" id="burgerBtn">☰</button>
+    </div>
+  </div>
+  <div id="mobileMenu">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a><a href="#dashboards">Dashboards</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Internal Audit · GRC · Credit Risk · Data Analytics</span>
+    <h1 id="heroName">Mohamed Tarek Salem</h1>
+    <div class="role" id="heroTitle">Internal Auditor | GRC & Risk Management Specialist | Credit Risk Analyst</div>
+    <div class="statement" id="heroStatement"></div>
+    <div class="hero-btns">
+      <a href="#experience" class="btn btn-primary">View My Experience</a>
+      <a href="#" class="btn btn-ghost" id="downloadCvBtn" style="display:none;">Download CV</a>
+    </div>
+  </div>
+</section>
+
+<section class="metrics">
+  <div class="wrap metric-grid" id="metricGrid"></div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head"><div><span class="section-eyebrow">About</span><h2>Turning Risk Into Better Decisions</h2></div></div>
+    <div id="aboutBody" style="max-width:720px;color:var(--text-secondary);font-size:15.5px;"></div>
+  </div>
+</section>
+
+<section id="experience" style="background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-eyebrow">Career</span><h2>Experience</h2></div>
+      <button class="btn btn-primary btn-sm admin-only" id="addBtn-experience">+ Add Experience</button>
+    </div>
+    <div class="timeline" id="list-experience"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-eyebrow">Data Analytics & Projects</span><h2>Selected Work</h2></div>
+      <button class="btn btn-primary btn-sm admin-only" id="addBtn-projects">+ Add Project</button>
+    </div>
+    <div class="card-grid" id="list-projects"></div>
+  </div>
+</section>
+
+<section id="certifications" style="background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-eyebrow">Licenses & Certifications</span><h2>Continuous Professional Development</h2></div>
+      <button class="btn btn-primary btn-sm admin-only" id="addBtn-certifications">+ Add Certification</button>
+    </div>
+    <div class="card-grid" id="list-certifications"></div>
+
+    <div class="section-head" style="margin-top:48px;">
+      <div><span class="section-eyebrow">Licenses</span><h2 style="font-size:22px;">Professional Licenses</h2></div>
+      <button class="btn btn-primary btn-sm admin-only" id="addBtn-licenses">+ Add License</button>
+    </div>
+    <div class="card-grid" id="list-licenses"></div>
+  </div>
+</section>
+
+<section id="dashboards">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-eyebrow">Dashboard Portfolio</span><h2>Data Analytics Case Studies</h2></div>
+      <button class="btn btn-primary btn-sm admin-only" id="addBtn-dashboards">+ Add Dashboard</button>
+    </div>
+    <div class="card-grid" id="list-dashboards"></div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-eyebrow">Education</span><h2>Academic Background</h2></div>
+      <button class="btn btn-primary btn-sm admin-only" id="addBtn-education">+ Add Education</button>
+    </div>
+    <div id="list-education"></div>
+  </div>
+</section>
+
+<section id="skills" style="background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-eyebrow">Skills</span><h2>Technical & Professional Skills</h2></div>
+      <button class="btn btn-primary btn-sm admin-only" id="addBtn-skills">+ Add Skill</button>
+    </div>
+    <div id="skillGroups"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-eyebrow">Contact</span><h2>Let's Connect</h2></div>
+      <button class="btn btn-primary btn-sm admin-only" id="addBtn-contact_links">+ Add Contact</button>
+    </div>
+    <div class="contact-grid" id="list-contact_links"></div>
+  </div>
+</section>
+
+<section id="datasetsSection" class="admin-only" style="display:none;background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-eyebrow">Admin Only · Private</span><h2>Datasets</h2>
+        <p style="color:var(--text-secondary);font-size:13px;margin-top:6px;">Datasets are never exposed on the public site — they exist only for your reference here in the Admin Panel, unpublished by default.</p>
+      </div>
+      <button class="btn btn-primary btn-sm" id="addBtn-datasets">+ Add Dataset</button>
+    </div>
+    <div class="card-grid" id="list-datasets"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-row">
+      <div><div class="display" style="font-size:16px;" id="footerName">Mohamed Tarek Salem</div><div style="color:var(--text-secondary);font-size:12.5px;" id="footerTitle"></div></div>
+      <div style="display:flex;gap:16px;" id="footerLinks"></div>
+    </div>
+    <div class="copyright">© 2026 Mohamed Tarek Salem. All Rights Reserved.</div>
+  </div>
+</footer>
+
+<div id="adminBar">
+  <div class="tag-live">✓ Admin mode — server-authenticated session</div>
+  <div style="display:flex;gap:10px;">
+    <label class="checkfield" style="margin:0;"><input type="checkbox" id="toggleDrafts"> Show drafts</label>
+    <button class="btn btn-ghost btn-sm" id="uploadCvBtn">Upload CV</button>
+    <button class="btn btn-ghost btn-sm" id="changePwBtn">Change password</button>
+    <button class="btn btn-ghost btn-sm" id="logoutBtn">Logout</button>
+  </div>
+</div>
+<input type="file" id="cvFileInput" accept="application/pdf" style="display:none;">
+
+<!-- Login modal -->
+<div class="modal-overlay" id="loginModal">
+  <div class="modal">
+    <button class="close-x" data-close="loginModal">✕</button>
+    <h3>Admin Authentication</h3>
+    <div id="loginErr" class="err-note" style="display:none;">Invalid username or password.</div>
+    <div class="field"><label>Username</label><input type="text" id="loginUser" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+    <div class="field">
+      <label>Password</label>
+      <div style="position:relative;">
+        <input type="password" id="loginPw" autocomplete="off" style="padding-right:42px;">
+        <button type="button" id="togglePwBtn" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--text-secondary);cursor:pointer;">👁</button>
+      </div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" data-close="loginModal">Cancel</button>
+      <button class="btn btn-primary btn-sm" id="doLogin">Login</button>
+    </div>
+  </div>
+</div>
+
+<!-- Change password modal -->
+<div class="modal-overlay" id="pwModal">
+  <div class="modal">
+    <button class="close-x" data-close="pwModal">✕</button>
+    <h3>Change Password</h3>
+    <div id="pwErr" class="err-note" style="display:none;"></div>
+    <div class="field"><label>Current password</label><input type="password" id="pwCurrent"></div>
+    <div class="field"><label>New password (min 8 characters)</label><input type="password" id="pwNew"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" data-close="pwModal">Cancel</button>
+      <button class="btn btn-primary btn-sm" id="doChangePw">Update</button>
+    </div>
+  </div>
+</div>
+
+<!-- Dashboard Detail Modal: public case-study view, also used as the admin's entry point for managing a dashboard's Aspects/KPIs/Insights -->
+<div class="modal-overlay" id="dashboardModal">
+  <div class="modal" style="max-width:760px;">
+    <button class="close-x" data-close="dashboardModal">✕</button>
+    <div id="dashboardModalBody"></div>
+  </div>
+</div>
+
+<!-- Generic record editor modal (used for experience / certifications / licenses / skills / projects / dashboards / dashboard_aspects / dashboard_kpis / dashboard_insights / datasets / education / achievements / contact_links) -->
+<div class="modal-overlay" id="itemModal">
+  <div class="modal">
+    <button class="close-x" data-close="itemModal">✕</button>
+    <h3 id="itemModalTitle">Edit item</h3>
+    <div id="itemFields"></div>
+    <div class="field"><label class="checkfield"><input type="checkbox" id="itemPublished" checked> Published</label></div>
+    <div class="modal-actions">
+      <button class="btn btn-danger btn-sm admin-only" id="deleteItemBtn" style="margin-right:auto;">Delete</button>
+      <button class="btn btn-ghost btn-sm" data-close="itemModal">Cancel</button>
+      <button class="btn btn-primary btn-sm" id="saveItemBtn">Save</button>
+    </div>
+  </div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
